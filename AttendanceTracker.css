@@ -1,0 +1,66 @@
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.student-card {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #f0f8ff;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+  transition: background-color 0.3s;
+}
+
+.student-card input[type="checkbox"] {
+  margin-right: 10px;
+  width: 18px;
+  height: 18px;
+}
+
+.student-card.present {
+  background-color: #d4edda; /* light green when present */
+}
+
+button {
+  padding: 8px 15px;
+  margin: 10px 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+button.mark-all {
+  background-color: #3498db;
+  color: white;
+}
+
+button.mark-all:hover {
+  background-color: #2980b9;
+}
+
+button.reset {
+  background-color: #e74c3c;
+  color: white;
+}
+
+button.reset:hover {
+  background-color: #c0392b;
+}
+
+h3 {
+  margin-top: 20px;
+  color: #34495e;
+}
